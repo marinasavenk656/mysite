@@ -1,0 +1,93 @@
+﻿* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Verdana, Arial, sans-serif;
+  background-color: gray;
+}
+
+
+/* HEADER */
+#header {
+     background-color: gray;}
+
+#header h1 {
+    font-size: 24px;
+    text-transform: uppercase;
+    font-weight: bold;
+    padding: 30px;
+}
+
+/* NAV */
+#nav {
+     background-color: gray;
+    border-top: 1px solid #ccc;
+    border-bottom: 1px solid #ccc;
+}
+
+#nav li {
+    float: left;
+    list-style: none;
+}
+
+#nav a {
+    display: block;
+    padding: 10px 25px;
+    text-decoration: none;
+    color: black;
+    border-right: 1px solid #ccc;
+}
+
+#nav a:hover {
+    font-weight: bold;
+}
+
+#nav:after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+/* WRAPPER */
+.wrapper {
+    background-color: gray;
+}
+
+/* SIDEBARS */
+#sidebar1 {
+    float: left;
+    width: 20%;
+    padding: 10px;
+}
+
+#sidebar2 {
+    float: right;
+    width: 20%;
+    padding: 10px;
+}
+
+/* ARTICLE */
+#article {
+ background-color: gray;
+    margin-left: 20%;
+    margin-right: 20%;
+    padding: 15px;
+    width: 60%;
+}
+
+/* FOOTER */
+#footer {
+    border-top: 1px solid #ccc;
+    text-align: center;
+    padding: 20px;
+}
+
+/* TEXT */
+.aside h2 {
+    font-size: 14px;
+}
+
+.aside p {
+    font-size: 12px;
+}
